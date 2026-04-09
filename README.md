@@ -1,0 +1,2 @@
+# gunlukApp
+flutter gunluk uygulaması
